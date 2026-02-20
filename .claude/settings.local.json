@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(java:*)",
+      "Bash(mysql:*)",
+      "Bash(mvn:*)",
+      "Bash(docker:*)",
+      "Bash(docker-compose:*)",
+      "Bash(npm create:*)",
+      "Bash(npm install:*)",
+      "Bash(curl:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(cmd /c dir /b \"C:\\\\learn\\\\-SpringBoot-Vue.js-\\\\frontend\\\\src\\\\components\")",
+      "Bash(cmd /c dir /b \"C:\\\\learn\\\\-SpringBoot-Vue.js-\\\\frontend\\\\src\\\\store\")",
+      "Bash(dir:*)",
+      "Bash(if not exist Social mkdir Social)",
+      "Bash(test:*)"
+    ]
+  }
+}
